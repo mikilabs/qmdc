@@ -2,7 +2,7 @@
   "name": "qmdc-vscode",
   "displayName": "QMDC — QMD.md Language Support",
   "description": "QMDC language support for QMD.md files: LSP-powered IntelliSense, live preview, and SQL queries over your Markdown.",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "publisher": "mikilabs",
   "icon": "icons/qmdc-marketplace.png",
   "license": "Apache-2.0",
